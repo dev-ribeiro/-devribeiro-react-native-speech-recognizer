@@ -1,0 +1,17 @@
+{
+  "cxxNamespace": ["devribeiro_reactnativespeechrecognizer"],
+  "ios": {
+    "iosModuleName": "ReactNativeSpeechRecognizer"
+  },
+  "android": {
+    "androidNamespace": ["devribeiro","reactnativespeechrecognizer"],
+    "androidCxxLibName": "devribeiro_reactnativespeechrecognizer"
+  },
+  "autolinking": {
+    "ReactNativeSpeechRecognizer": {
+      "swift": "ReactNativeSpeechRecognizer",
+      "kotlin": "ReactNativeSpeechRecognizer"
+    }
+  },
+  "ignorePaths": ["node_modules"]
+}
